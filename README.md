@@ -1,5 +1,9 @@
 # EchoDiff 回声尺
 
+**简体中文** · [English guide](README.en.md) · [下载 ZIP / Download ZIP](https://github.com/Corey52HZ/EchoDiff/archive/refs/heads/main.zip)
+
+Compare shell output from Claude Code or Codex logs offline. Unzip the project, open `EchoDiff.html` in Chrome and select **EN** to try all four demos.
+
 一款在本机运行的 Claude Code 与 Codex 终端输出对比工具。它帮助你判断一次改变之后，同一条命令是返回了更多文字、运行得更频繁，还是两次做的工作不同。用固定答案的纯文本样本，可以检查输出缩短时丢了哪些已知行。
 
 **立即运行**　在 GitHub 仓库首页选择 **Code → Download ZIP**，解压后用 Chrome 打开 [EchoDiff.html](EchoDiff.html)。自带 4 个合成示例，可切换中英文。网页无安装步骤，无账号，无 API 密钥和服务器要求。浏览器版与命令行版使用相同的解析和对比代码。
@@ -99,6 +103,4 @@ node tests/check-evidence.cjs
 - 只计配对的终端文本。字符数不是 token、账单、上下文总量、缓存价格或可用额度。应用不判断服务商是否改变规则。
 - 同一命令在不同提交中会产生不同结果。三项拆分是算术关系。所选样本不能保证因果关系。更多范围说明和可复验结果见 [验证记录](docs/VALIDATION.md)。
 
-## English quick start
-
-Open `EchoDiff.html` in a modern browser and select **EN**. Try the synthetic truncation scenario, then import your own local JSONL files. Use one provider and stable project, model, and client settings. Compare output per active session and inspect exact coverage before interpreting a change. Verify task acceptance separately, and review all exports before sharing. The app has no server, API key, or runtime dependency. Node.js is only needed for the optional CLI and rebuild.
+[English documentation](README.en.md) · [English demo screenshot](docs/demo-en.png)
