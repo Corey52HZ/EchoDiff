@@ -1,0 +1,13 @@
+{
+  "name": "echodiff-local",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Offline comparison of shell output in Claude Code and Codex JSONL logs.",
+  "engines": {"node": ">=18"},
+  "scripts": {
+    "build": "node build.cjs",
+    "samples": "node make-samples.cjs",
+    "test": "node --test tests/engine.test.cjs tests/cli.test.cjs",
+    "demo": "node cli.cjs --demo rise"
+  }
+}

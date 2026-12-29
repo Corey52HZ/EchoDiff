@@ -1,0 +1,133 @@
+[
+  {
+    "source": "https://github.com/mstuart/peek/blob/dfa72059f7a9b38fd9702c3628262946e4dcc2a7/test/fixtures/claude-code/v2.1.104/cache-heavy.jsonl",
+    "sha": "333805edcefe3a50653b9a86a4813740d33c516e",
+    "chars": [],
+    "unpaired": 0
+  },
+  {
+    "source": "https://github.com/mstuart/peek/blob/dfa72059f7a9b38fd9702c3628262946e4dcc2a7/test/fixtures/claude-code/v2.1.104/cache-miss-reason.jsonl",
+    "sha": "9a8f961b2e3350b0a51cc6e4bbdf47f325e4d71e",
+    "chars": [],
+    "unpaired": 0
+  },
+  {
+    "source": "https://github.com/mstuart/peek/blob/dfa72059f7a9b38fd9702c3628262946e4dcc2a7/test/fixtures/claude-code/v2.1.104/compaction.jsonl",
+    "sha": "648c1f7320da2aa7bc7f297523989a1d3a80714c",
+    "chars": [],
+    "unpaired": 0
+  },
+  {
+    "source": "https://github.com/mstuart/peek/blob/dfa72059f7a9b38fd9702c3628262946e4dcc2a7/test/fixtures/claude-code/v2.1.104/iterations-multi.jsonl",
+    "sha": "5d7a14e1bc877de8eed5d5c98cf526b5fac5f594",
+    "chars": [],
+    "unpaired": 0
+  },
+  {
+    "source": "https://github.com/mstuart/peek/blob/dfa72059f7a9b38fd9702c3628262946e4dcc2a7/test/fixtures/claude-code/v2.1.104/normal-turns.jsonl",
+    "sha": "2919cc0f1e8ccb7f2d1c933656f78484e90b68e8",
+    "chars": [],
+    "unpaired": 0
+  },
+  {
+    "source": "https://github.com/mstuart/peek/blob/dfa72059f7a9b38fd9702c3628262946e4dcc2a7/test/fixtures/claude-code/v2.1.104/sidechain-replay.jsonl",
+    "sha": "f2b814d48a18d60e01c478a2e6ff92d1f6f739fd",
+    "chars": [],
+    "unpaired": 0
+  },
+  {
+    "source": "https://github.com/mstuart/peek/blob/dfa72059f7a9b38fd9702c3628262946e4dcc2a7/test/fixtures/claude-code/v2.1.104/streaming-split.jsonl",
+    "sha": "ffe48db322586df9ecc38b9c9202ffb48fc64aa2",
+    "chars": [
+      112
+    ],
+    "unpaired": 0
+  },
+  {
+    "source": "https://github.com/mstuart/peek/blob/dfa72059f7a9b38fd9702c3628262946e4dcc2a7/test/fixtures/claude-code/v2.1.104/tool-use-names.jsonl",
+    "sha": "88405f231a34af78ab2fbb25ad02521c809ddae4",
+    "chars": [],
+    "unpaired": 0
+  },
+  {
+    "source": "https://github.com/mstuart/peek/blob/dfa72059f7a9b38fd9702c3628262946e4dcc2a7/test/fixtures/claude-code/v2.1.104/unknown-type-and-model.jsonl",
+    "sha": "42728661dc06573869647460b221fdc907e721ce",
+    "chars": [],
+    "unpaired": 0
+  },
+  {
+    "source": "https://github.com/mstuart/peek/blob/dfa72059f7a9b38fd9702c3628262946e4dcc2a7/test/fixtures/claude-code/v2.1.225/20000000-2000-4200-8200-200000000001.jsonl",
+    "sha": "64c6af95f1ac8c367015988d832334860c979353",
+    "chars": [],
+    "unpaired": 0
+  },
+  {
+    "source": "https://github.com/mstuart/peek/blob/dfa72059f7a9b38fd9702c3628262946e4dcc2a7/test/fixtures/claude-code/v2.1.225/20000000-2000-4200-8200-200000000001/subagents/agent-abc123.jsonl",
+    "sha": "f9f37fc357b9b15c352259a916739b9705914b27",
+    "chars": [
+      75
+    ],
+    "unpaired": 0
+  },
+  {
+    "source": "https://github.com/mstuart/peek/blob/dfa72059f7a9b38fd9702c3628262946e4dcc2a7/test/fixtures/claude-code/v2.1.225/20000000-2000-4200-8200-200000000002/subagents/agent-def456.jsonl",
+    "sha": "1b8b0fc6bffaf79768b10aec98ed8b2e402d3552",
+    "chars": [
+      45
+    ],
+    "unpaired": 0
+  },
+  {
+    "source": "https://github.com/mstuart/peek/blob/dfa72059f7a9b38fd9702c3628262946e4dcc2a7/test/fixtures/claude-code/v2.1.225/20000000-2000-4200-8200-200000000003.jsonl",
+    "sha": "5ac87ef8be89cd6dfa29c1cc6e3f91a00e286d77",
+    "chars": [
+      83
+    ],
+    "unpaired": 0
+  },
+  {
+    "source": "https://github.com/mstuart/peek/blob/dfa72059f7a9b38fd9702c3628262946e4dcc2a7/test/fixtures/claude-code/v2.1.225/streaming-split-compaction.jsonl",
+    "sha": "5e85cdbee13811ec13ff62592b4cfa8947882b0f",
+    "chars": [],
+    "unpaired": 1
+  },
+  {
+    "source": "https://github.com/mstuart/peek/blob/dfa72059f7a9b38fd9702c3628262946e4dcc2a7/test/fixtures/codex/v0.134/compaction.jsonl",
+    "sha": "b35be4de8b0ea99597211feab2074e70c978f64d",
+    "chars": [],
+    "unpaired": 0
+  },
+  {
+    "source": "https://github.com/mstuart/peek/blob/dfa72059f7a9b38fd9702c3628262946e4dcc2a7/test/fixtures/codex/v0.134/full-turn.jsonl",
+    "sha": "2c8e14107978052fc99f26a886ceb5fd588fbf60",
+    "chars": [],
+    "unpaired": 0
+  },
+  {
+    "source": "https://github.com/mstuart/peek/blob/dfa72059f7a9b38fd9702c3628262946e4dcc2a7/test/fixtures/codex/v0.134/real-capture-redacted.jsonl",
+    "sha": "13b5005ebb4eeedb15e4cc48f33eaf3810f6f4f9",
+    "chars": [],
+    "unpaired": 0
+  },
+  {
+    "source": "https://github.com/mstuart/peek/blob/dfa72059f7a9b38fd9702c3628262946e4dcc2a7/test/fixtures/codex/v0.134/real-capture-tools-redacted.jsonl",
+    "sha": "5fa437922b50be432ef5846cc6c945509cb74d23",
+    "chars": [
+      147,
+      115
+    ],
+    "unpaired": 0
+  },
+  {
+    "source": "https://github.com/mstuart/peek/blob/dfa72059f7a9b38fd9702c3628262946e4dcc2a7/test/fixtures/codex/v0.134/unknown-variant.jsonl",
+    "sha": "0a84311ae614dee0f20e6acb46e78bf4ff30e17e",
+    "chars": [],
+    "unpaired": 0
+  },
+  {
+    "source": "https://github.com/mstuart/peek/blob/dfa72059f7a9b38fd9702c3628262946e4dcc2a7/test/fixtures/codex/v0.88/basic-session.jsonl",
+    "sha": "ab7eff66e3669e1e18bfa543737038eb5ca30c30",
+    "chars": [],
+    "unpaired": 0
+  }
+]

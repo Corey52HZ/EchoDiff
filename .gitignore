@@ -1,0 +1,21 @@
+# Local-only logs and agent history. Keep just the synthetic test fixtures.
+*.jsonl
+*.ndjson
+*.log
+!/samples/ClaudeCode/*/ClaudeCode-[123]-[1-6].jsonl
+!/samples/Codex/*/Codex-[123]-[1-6].jsonl
+!/samples/Control/*/Control-[123]-[1-6].jsonl
+.claude/
+.codex/
+.env
+.env.*
+*.pem
+*.key
+EchoDiff-*.json
+EchoDiff-*.csv
+EchoDiff-*.md
+node_modules/
+coverage/
+.DS_Store
+Thumbs.db
+*.zip
