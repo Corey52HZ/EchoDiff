@@ -1,6 +1,6 @@
 # EchoDiff 回声尺
 
-**简体中文** · [English guide](README.en.md) · [下载 ZIP / Download ZIP](https://github.com/Corey52HZ/EchoDiff/archive/refs/heads/main.zip)
+**简体中文** · [English guide](README.en.md) · [下载 ZIP / Download ZIP](https://github.com/Corey52HZ/EchoDiff/archive/refs/heads/main.zip) · [MIT 许可证](LICENSE)
 
 Compare shell output from Claude Code or Codex logs offline. Unzip the project, open `EchoDiff.html` in Chrome and select **EN** to try all four demos.
 
@@ -8,8 +8,7 @@ Compare shell output from Claude Code or Codex logs offline. Unzip the project, 
 
 **立即运行**　在 GitHub 仓库首页选择 **Code → Download ZIP**，解压后用 Chrome 打开 [EchoDiff.html](EchoDiff.html)。自带 4 个合成示例，可切换中英文。网页无安装步骤，无账号，无 API 密钥和服务器要求。浏览器版与命令行版使用相同的解析和对比代码。
 
-- [打开中文产品机会研究](Research.html) · [四个平台的 70 条证据](Evidence.csv)
-- [验证记录与技术边界](docs/VALIDATION.md) · [首批付费试验](docs/PILOT.md) · [32 个竞品仓库](docs/Competition.csv)
+- [终端输出技术调研](Research.html) · [四个平台的 63 条记录](Evidence.csv) · [验证记录与技术边界](docs/VALIDATION.md)
 - [主要对照样本](samples/ClaudeCode/) · [固定答案文本](samples/echodiff-check.txt)
 
 ## 三分钟试用
@@ -83,7 +82,7 @@ node cli.cjs --before samples/ClaudeCode/A-before --after samples/ClaudeCode/B-a
 | 2 | 参数或读取失败、缺少一侧，或在启用阈值时样本不够可比。缺少关键字段、重复跨组、角色混合、上限变化、截断提示、部分验收失败等也可能出现此码。 |
 | 3 | 启用门槛且增长超限，复测侧固定样本不完整，或手填的 B 通过率下降、B 无任务通过。 |
 
-门槛不替代你的测试套件。手填通过数的任务总量和日志会话数是独立口径。即使全部通过也不能证明节省了订阅费。
+请同时运行项目的测试套件。手填的任务总数与日志中的会话数分别统计。
 
 ### 重新构建与测试
 
@@ -100,7 +99,9 @@ node tests/check-evidence.cjs
 
 - 网页只读你明确选取的文件，文件引用和分析状态保留于本次打开的页面。清空或刷新可释放它们。无远程字体、分析脚本、第三方运行库或网络接口。浏览器下载、剪贴板、系统历史和安装的扩展仍受本机环境管理。
 - 导出不含命令原文、原始返回、提示词、路径、原始会话标识或绝对时间。有限的版本、模型名、统计量和手填验收可能仍可辨识你的环境。对外分享前请复查。工单摘要同样只生成文本。
-- 只计配对的终端文本。字符数不是 token、账单、上下文总量、缓存价格或可用额度。应用不判断服务商是否改变规则。
+- 只计配对的终端文本。字符数无法换算成 token、完整上下文或可用额度。应用不判断服务商是否改变规则。
 - 同一命令在不同提交中会产生不同结果。三项拆分是算术关系。所选样本不能保证因果关系。更多范围说明和可复验结果见 [验证记录](docs/VALIDATION.md)。
 
-[English documentation](README.en.md) · [English demo screenshot](docs/demo-en.png)
+## 开源许可证
+
+EchoDiff 采用 [MIT 许可证](LICENSE)，版权署名为 © 2026 Corey52HZ。单文件版 `EchoDiff.html` 也包含完整许可文本。调研中引用的第三方资料保留各自的许可和权利归属。

@@ -12,12 +12,12 @@
 | 网页主流程 | 7 组通过，涵盖多文件、分组、按时间切换、复测、合成与公开样本、重复及损坏输入、保留前次数据、下载、编号、隐藏命令与注入字符转义。 |
 | 验收和工单 | 3 组通过。检查非法分数、通过率下降、双零通过、切换分组时清除、没有时间戳的单侧数据、截断提示，以及工单和 JSON 导出。 |
 | 桌面与手机尺寸 | 主页面 12 种宽度 × 2 种语言，检查文档无水平溢出。另测 320 像素下的验收输入和摘要预览。宽数据表可在表格内横向滚动。 |
-| 研究报告 | 5 组通过。70 个原帖链接与证据表逐条一致，完整 CSV 与页面下载字节一致。复算、联动筛选、日期图、32 个仓库入口、12 种窗口宽度、4 个场景跳转均已验证。未承诺所有外部链接将一直可访问。 |
+| 技术调研 | 5 组通过。63 个原帖链接与记录表逐条一致，完整 CSV 与页面下载字节一致。复算、联动筛选、日期图、12 种窗口宽度和 4 个场景跳转均已验证。外部链接可能失效。 |
 | 网络和存储 | 主页面检查记录到的远程请求为 0。localStorage 和 sessionStorage 为空。受测环境使用了 Web Worker。 |
 | 文件压力 | 合成 JSONL 共 234,604,472 字节，约 223.7 MiB。24,000 条终端结果，240 个会话，40 条共同命令。另插入一行 17 MiB 和一行损坏 JSON，分开计数为 1 和 1。取消后重试正常，CLI 和浏览器的完整 JSON 深度相等。 |
 | 固定文本 | 实际运行了 POSIX 的 3 条内置只读命令并逐行核对，分别为 16、96、384 行。另用测试覆盖 PowerShell 命令识别、CRLF、丢行、重复行和错误标记。 |
 
-这些是本机测试记录。没有用真实付费工作负载做端到端实测，未在 Windows、真实手机或其他浏览器上逐一测试。没有在 PowerShell 运行原生命令。浏览器测试是不同视口的模拟。CLI 声明支持 Node.js 18 及以上，本次实测版本如上。大文件耗时和内存取决于日志形态、可配对事件数和不同命令数。
+这些是本机测试记录。测试使用合成数据和公开夹具，未在 Windows、真实手机或其他浏览器上逐一测试。没有在 PowerShell 运行原生命令。浏览器测试是不同视口的模拟。CLI 声明支持 Node.js 18 及以上，本次实测版本如上。大文件耗时和内存取决于日志形态、可配对事件数和不同命令数。
 
 ## 不依赖用户日志的复验
 
@@ -25,6 +25,7 @@
 
 ```sh
 node --test tests/engine.test.cjs tests/cli.test.cjs
+node tests/check-evidence.cjs
 node cli.cjs --before samples/ClaudeCode/A-before --after samples/ClaudeCode/B-after --format json
 node cli.cjs --auto samples/Codex --left 0.1.0 --right 0.2.0 --format issue
 node cli.cjs --demo batch --basis step
@@ -45,7 +46,7 @@ node cli.cjs --demo batch --outcomes 0/15,0/15 --fail-above 25
 
 ### 第三方格式检查
 
-使用 [Peek 的公开测试目录](https://github.com/mstuart/peek/tree/dfa72059f7a9b38fd9702c3628262946e4dcc2a7/test/fixtures) 中 Claude Code 与 Codex 子目录下全部 20 个 JSONL 夹具，包含合成与公开脱敏记录。它们仅检验日志兼容性，与市场研究的 30 天窗口无关。原始文件未重新分发。[文件来源和预期结果](public-fixtures.json) 记录每个公开 URL、Git 文件对象 SHA、预期字符数组、未配对数。
+使用 [Peek 的公开测试目录](https://github.com/mstuart/peek/tree/dfa72059f7a9b38fd9702c3628262946e4dcc2a7/test/fixtures) 中 Claude Code 与 Codex 子目录下全部 20 个 JSONL 夹具，包含合成与公开脱敏记录。它们仅检验日志兼容性，未计入技术调研的 30 天样本。原始文件未重新分发。[文件来源和预期结果](public-fixtures.json) 记录每个公开 URL、Git 文件对象 SHA、预期字符数组、未配对数。
 
 独立核对仅对该批夹具中出现的 Bash 与 exec_command，分别按 tool_use_id 或 call_id 查找对应输出，对返回文本用 Python 的 len 计数。Claude Code 共 4 条结果，长度依次为 112、75、45、83。Codex 共 2 条，长度 147、115。若要重新检验，可自行取得上述版本的仓库副本后执行下列命令，检查脚本只读传入的测试目录。
 

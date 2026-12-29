@@ -1,59 +1,59 @@
 # EchoDiff 1.0.0  /  2026-12-29
 macOS arm64 · Node 25.9.0 · Chrome 138
-Test timings are local observations, not performance guarantees.
+Timings reflect one local test run.
 
-✔ Help and sample output work without installation (175.699458ms)
-✔ Generated control file is byte-identical to --probe and has unique rows (48.832875ms)
-✔ Three fixed reference commands produce the promised rows on POSIX (20.244208ms)
-✔ Folder traversal, single file input and summaries are consistent (186.372042ms)
-✔ Auto version and UTC grouping choose distinct non-empty sides (131.682416ms)
-✔ Automation guard distinguishes insufficient data, growth, batching, missing control rows and recovery (436.389917ms)
-✔ Mixed sources need an explicit provider and unknown filters never produce a false pass (387.106541ms)
-✔ Errors do not disclose paths, arbitrary options or log content (261.891125ms)
-✔ HTML build is reproducible and contains no network script or CDN (5.004459ms)
-✔ Issue summaries and manual outcomes are available from the CLI (247.799291ms)
-✔ Unicode code points / empty output / multimodal text only (3.290667ms)
-✔ IDs pair out of order inside a file (0.646792ms)
-✔ Parallel tools share the same Claude message ID and model step (0.370833ms)
-✔ Streaming duplicates and repeated result UUIDs are deduplicated (0.118583ms)
-✔ Main and sidechain calls are separated (0.284125ms)
-✔ Subagent files are recognized without a role in the lines (0.068083ms)
-✔ Unequal identifiers, ambiguity and partial files are not guessed (0.116958ms)
-✔ No pairing across separate files or sessions (0.068667ms)
-✔ Repeated files and A/B overlap count only once (0.518875ms)
-✔ Only shell content is counted, never metadata or user text (0.163833ms)
-✔ Codex output formats and Bash names (0.442417ms)
-✔ Old local_shell_call argv and call IDs work (0.548541ms)
-✔ Codex event_msg output mirrored alongside response_item is not double counted (0.064917ms)
-✔ A benchmark cut and role groups never mix providers (0.077334ms)
-✔ Exact match uses full argument string, model, role, directory and tool name (5.753334ms)
-✔ Partial or malformed log lines are counted and valid data survives (0.082458ms)
-✔ Streaming UTF-8, BOM, CRLF, skipped huge line, incomplete final line (0.4335ms)
-✔ Invalid UTF-8 is not accepted as a valid record (0.117542ms)
-✔ Version numbers sort numerically. UTC split includes exact pivot in B (0.174ms)
-✔ ASCII and PowerShell reference cases have three different known answers (1.643792ms)
-✔ Missing, duplicated, and wrong control lines are separately detectable (0.062375ms)
-✔ Quick repeats are scoped to session and command, not every subsequent call (0.116208ms)
-✔ Median and nearest-rank P90 include zero-length text (0.295833ms)
-✔ Manual groups disallow double counting, classify a changed input as unmatched (0.092042ms)
-✔ Only the single-observation side is described, not a fictitious change (0.133875ms)
-✔ Commands and secrets never enter reports, labels, Markdown or CSV (5.20075ms)
-✔ Sample flag is retained after import and clear in all exports (11.401833ms)
-✔ Algebraic identity, reversal and scale over 500 deterministic random cohorts (34.909667ms)
-✔ Diagnostic guard distinguishes noisy observations, a rise and a retest (40.85775ms)
-✔ A single version without separable timestamps stays available for a one-sided report (0.338584ms)
-✔ The auto time split advances past a repeated earliest timestamp (0.0985ms)
-✔ Manual B to C and swaps keep their original group labels in every export (14.408667ms)
-✔ Reasons for non-pairing and both coverage denominators agree with totals (6.308667ms)
-✔ A changed max_output_tokens is called out without exposing values or breaking exact pairs (1.014ms)
-✔ Likely partial previews and still-running shells are flagged, not silently expanded (0.307959ms)
-✔ Informational file fallback warning when session IDs are absent (0.18625ms)
-✔ Many matching short calls cannot hide low text coverage from a huge new return (7.025292ms)
-✔ When a negative outlier is largest in absolute value, investigate a positive family for a rise (0.047125ms)
-✔ Acceptance is optional, bounded, numeric, and separate from shell status (6.40575ms)
-✔ An overall shorter result can still be an unsuccessful task or an incomplete control (15.716125ms)
-✔ Support summaries also omit raw content and only the largest return is located for each side (0.533916ms)
-✔ Truncation map groups recurring holes with an explicit stride and no raw text (8.347958ms)
+✔ Help and sample output work without installation (173.484083ms)
+✔ Generated control file is byte-identical to --probe and has unique rows (46.270792ms)
+✔ Three fixed reference commands produce the promised rows on POSIX (18.833291ms)
+✔ Folder traversal, single file input and summaries are consistent (185.87925ms)
+✔ Auto version and UTC grouping choose distinct non-empty sides (128.070334ms)
+✔ Automation guard distinguishes insufficient data, growth, batching, missing control rows and recovery (433.585375ms)
+✔ Mixed sources need an explicit provider and unknown filters never produce a false pass (387.576666ms)
+✔ Errors do not disclose paths, arbitrary options or log content (257.61925ms)
+✔ HTML build is reproducible and contains no network script or CDN (5.273ms)
+✔ Issue summaries and manual outcomes are available from the CLI (232.904333ms)
+✔ Unicode code points / empty output / multimodal text only (3.254792ms)
+✔ IDs pair out of order inside a file (0.656709ms)
+✔ Parallel tools share the same Claude message ID and model step (0.363916ms)
+✔ Streaming duplicates and repeated result UUIDs are deduplicated (0.104209ms)
+✔ Main and sidechain calls are separated (0.291291ms)
+✔ Subagent files are recognized without a role in the lines (0.068292ms)
+✔ Unequal identifiers, ambiguity and partial files are not guessed (0.109875ms)
+✔ No pairing across separate files or sessions (0.066541ms)
+✔ Repeated files and A/B overlap count only once (0.507208ms)
+✔ Only shell content is counted, never metadata or user text (0.137459ms)
+✔ Codex output formats and Bash names (0.271084ms)
+✔ Old local_shell_call argv and call IDs work (0.421959ms)
+✔ Codex event_msg output mirrored alongside response_item is not double counted (0.072875ms)
+✔ A benchmark cut and role groups never mix providers (0.094666ms)
+✔ Exact match uses full argument string, model, role, directory and tool name (5.86925ms)
+✔ Partial or malformed log lines are counted and valid data survives (0.081625ms)
+✔ Streaming UTF-8, BOM, CRLF, skipped huge line, incomplete final line (0.419ms)
+✔ Invalid UTF-8 is not accepted as a valid record (0.082084ms)
+✔ Version numbers sort numerically. UTC split includes exact pivot in B (0.111083ms)
+✔ ASCII and PowerShell reference cases have three different known answers (1.36125ms)
+✔ Missing, duplicated, and wrong control lines are separately detectable (0.068833ms)
+✔ Quick repeats are scoped to session and command, not every subsequent call (0.124375ms)
+✔ Median and nearest-rank P90 include zero-length text (0.542167ms)
+✔ Manual groups disallow double counting, classify a changed input as unmatched (0.093042ms)
+✔ Only the single-observation side is described, not a fictitious change (0.149792ms)
+✔ Commands and secrets never enter reports, labels, Markdown or CSV (8.210916ms)
+✔ Sample flag is retained after import and clear in all exports (12.589291ms)
+✔ Algebraic identity, reversal and scale over 500 deterministic random cohorts (35.437ms)
+✔ Diagnostic guard distinguishes noisy observations, a rise and a retest (40.382416ms)
+✔ A single version without separable timestamps stays available for a one-sided report (0.360708ms)
+✔ The auto time split advances past a repeated earliest timestamp (0.10475ms)
+✔ Manual B to C and swaps keep their original group labels in every export (14.405417ms)
+✔ Reasons for non-pairing and both coverage denominators agree with totals (6.377416ms)
+✔ A changed max_output_tokens is called out without exposing values or breaking exact pairs (0.769833ms)
+✔ Likely partial previews and still-running shells are flagged, not silently expanded (0.09325ms)
+✔ Informational file fallback warning when session IDs are absent (0.079083ms)
+✔ Many matching short calls cannot hide low text coverage from a huge new return (6.907125ms)
+✔ When a negative outlier is largest in absolute value, investigate a positive family for a rise (0.038875ms)
+✔ Acceptance is optional, bounded, numeric, and separate from shell status (6.651417ms)
+✔ An overall shorter result can still be an unsuccessful task or an incomplete control (15.258ms)
+✔ Support summaries also omit raw content and only the largest return is located for each side (0.498ms)
+✔ Truncation map groups recurring holes with an explicit stride and no raw text (8.184333ms)
 ℹ tests 52
 ℹ suites 0
 ℹ pass 52
@@ -61,7 +61,7 @@ Test timings are local observations, not performance guarantees.
 ℹ cancelled 0
 ℹ skipped 0
 ℹ todo 0
-ℹ duration_ms 1965.659958
+ℹ duration_ms 1932.982542
 
 PASS 1/7: demo, filtering, drill-down, controls, locale and downloads
 PASS 2/7: local multi-file import, time boundary, version order, reset
@@ -70,16 +70,19 @@ PASS 4/7: malformed inputs, duplicate detection, failed import retains prior sta
 PASS 5/7: privacy, escaped local reveal, three export formats
 PASS 6/7: 24 viewport/locale combinations
 PASS 7/7: zero remote requests, empty browser storage, workers created = 7
-PASS 1/5: 70 source links and IDs, full UTF-8 CSV identical to ledger
-PASS 2/5: 9 group filters, stacked filters, search, single-row CSV, date chart
-PASS 3/5: arithmetic recomputes on change, reset, 32 project references
+
+PASS 1/5: 63 source links and IDs, full UTF-8 CSV identical to ledger
+PASS 2/5: 8 group filters, stacked filters, search, single-row CSV, date chart
+PASS 3/5: arithmetic recomputes on change, reset, chapter navigation and inline citations
 PASS 4/5: 12 viewport widths, including phone and desktop
 PASS 5/5: 4 local links load the intended app scenarios, no network
+
 PASS outcomes 1/3: validation, failed tasks, issue/JSON, locale and invalidation
 PASS outcomes 2/3: 320px phone inputs and issue preview
 PASS outcomes 3/3: no timestamps, mismatched project, truncation and redaction
+
 stress bytes 234604472
-CLI duration ms 514
+CLI duration ms 500
 cancel preserved file
-browser duration ms 797
+browser duration ms 808
 PASS: 24,000 results, one deliberately oversized line, one malformed line, CLI and browser JSON deep equal.

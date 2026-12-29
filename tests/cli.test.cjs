@@ -69,6 +69,10 @@ test('HTML build is reproducible and contains no network script or CDN',()=>{
   try{
     require('../build.cjs')(out);const html=fs.readFileSync(out,'utf8');
     assert.equal(html,fs.readFileSync(cp('EchoDiff.html'),'utf8'));
+    const license=fs.readFileSync(cp('LICENSE'),'utf8').trimEnd();
+    assert.equal(require('../package.json').license,'MIT');
+    assert.match(license,/^MIT License\n\nCopyright \(c\) \d{4} .+/);
+    assert.ok(html.includes('<!--\n'+license+'\n-->'));
     assert.match(html,/connect-src 'none'/);
     assert.doesNotMatch(html,/<script[^>]+src=|<link[^>]+href="https?:|<img[^>]+src="https?:/i);
   }finally{if(fs.existsSync(out))fs.unlinkSync(out);fs.rmdirSync(temp);}

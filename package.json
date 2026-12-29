@@ -1,6 +1,7 @@
 {
   "name": "echodiff-local",
   "version": "1.0.0",
+  "license": "MIT",
   "private": true,
   "description": "Offline comparison of shell output in Claude Code and Codex JSONL logs.",
   "engines": {"node": ">=18"},

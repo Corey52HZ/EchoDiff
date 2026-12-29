@@ -1,6 +1,6 @@
 # EchoDiff
 
-**English** · [简体中文](README.md) · [Download ZIP](https://github.com/Corey52HZ/EchoDiff/archive/refs/heads/main.zip)
+**English** · [简体中文](README.md) · [Download ZIP](https://github.com/Corey52HZ/EchoDiff/archive/refs/heads/main.zip) · [MIT License](LICENSE)
 
 EchoDiff compares shell output in two sets of **Claude Code** or **Codex** session logs. It shows which commands returned more text, which ran more often, and how much of the change came from commands that appeared on only one side.
 
@@ -103,4 +103,8 @@ node tests/check-evidence.cjs
 
 The build regenerates `EchoDiff.html` from [src](src/). The last command checks the research totals offline. Run `node make-samples.cjs` only to regenerate the bundled synthetic fixtures. It overwrites the reserved sample files.
 
-More project material in Chinese includes [validation and limitations](docs/VALIDATION.md), the [research report](Research.html), [70 public sources](Evidence.csv), [competitor data](docs/Competition.csv) and the [proposed pilot](docs/PILOT.md). Open the downloaded HTML report locally to use its interactive filters.
+The [technical report](Research.html), [63 public records](Evidence.csv) and [validation notes](docs/VALIDATION.md) are in Chinese. Open the downloaded HTML report locally to explore its interactive charts and filters.
+
+## License
+
+EchoDiff is available under the [MIT License](LICENSE). Copyright © 2026 Corey52HZ. The standalone `EchoDiff.html` file includes the full license text. Third-party materials referenced in the research retain their original terms.
